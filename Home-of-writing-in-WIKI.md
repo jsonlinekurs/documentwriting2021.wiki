@@ -1,3 +1,11 @@
-## ## # Welcome to the first steps in writing on 20 january in documentwriting2021 wiki!
-this is how to create a table ...
-3.
+# ## # ## ## ## ## # Welcome to the first steps in writing on 20 january in documentwriting2021 wiki!
+this is how to create a table ... with the left keyboard button above the windows button, the perpendicular is created and for the column to be displayed the 3 dashes are inserted among the perpendiculars.
+
+the #(pound sign) is automatically inserted by the WiKi.
+
+
+
+##  column 1 | column 2 | column 3 | column 4|
+---|---|---|---|
+
+
