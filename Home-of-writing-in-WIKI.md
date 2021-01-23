@@ -12,7 +12,8 @@ the #(pound sign) is automatically inserted by the WiKi.
 
 
 creating a table of contents in wiki
-[table of contents creating](#Table-of-Contents-creating)
+1. [table of contents creating](#Table-of-Contents-creating)
+  2.[for the sub-titles](#the-sub-titles)
 
 
 
