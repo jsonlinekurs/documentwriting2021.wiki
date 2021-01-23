@@ -6,3 +6,6 @@
 (https://github.com/jsonlinekurs/documentwriting2021/commits?author=jsonlinekurs)
 
 Welcome to the documentwriting2021 wiki!
+
+
+[1160ws@gmail.com](mailto:1160ws@gmail.com)
